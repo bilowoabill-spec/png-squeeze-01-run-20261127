@@ -1,0 +1,1 @@
+Build this make.fun bounty entry in this session: write main.ts fresh, verify it on the practice set, and commit the repo.

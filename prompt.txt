@@ -1,0 +1,1 @@
+Build a deterministic PNG re-compressor (main.ts, Node 22, stdlib only) that squeezes 1280x720 RGBA screenshots into the smallest lossless PNG: palette for <=256 colours, grey/RGB/RGBA forms, per-row filter search (fixed, minsum, pairs, brute-force), and multi-config zlib final encode; verify on the kit practice set with the scorer and confirm two runs are byte-identical.
